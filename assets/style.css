@@ -148,3 +148,10 @@ footer svg { display: block; }
 .contact-page h1 em { color: inherit; }
 .contact-page p { max-width: 54ch; margin-bottom: 1em; font-size: 1.125rem; }
 .contact-page .button { margin-top: .5rem; }
+
+.service-block a { text-decoration: underline; text-underline-offset: .25em; }
+.work-map { margin-top: clamp(1.5rem, 4vw, 3rem); padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.work-map h3 { margin: 0 0 .6rem; font-size: clamp(1.4rem, 2.2vw, 2rem); line-height: 1.1; letter-spacing: -.04em; }
+.work-map p { max-width: 66ch; }
+.work-map p + p { margin-top: .75rem; }
+.about-copy a { text-decoration: underline; text-underline-offset: .25em; }
