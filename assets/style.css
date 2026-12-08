@@ -160,3 +160,18 @@ footer svg { display: block; }
 
 .service-block a { text-decoration: underline; text-underline-offset: .25em; }
 .about-copy a { text-decoration: underline; text-underline-offset: .25em; }
+
+.card { min-width: 0; }
+.jacket-default { background: var(--paper); color: var(--accent); }
+.cuaderno-page { padding: clamp(2rem, 5vw, 5rem) max(5vw, calc((100vw - 1360px)/2)); }
+.cuaderno-page h1 { font-size: clamp(2.65rem, 7vw, 6rem); line-height: .95; margin: 0 0 .55em; overflow-wrap: anywhere; }
+.cuaderno-entry { max-width: 68ch; margin-inline: auto; }
+.cuaderno-entry h1 { margin-top: .5em; }
+.entry-author { font-weight: 650; }
+.entry-date { display: block; margin-top: .45rem; font-size: .875rem; }
+.entry-copy { margin-top: 2rem; font: 1.2rem/1.65 Georgia, serif; }
+.entry-copy p + p { margin-top: 1em; }
+.entry-copy a { text-decoration: underline; text-underline-offset: .2em; }
+.entry-taxonomy { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--line); }
+.entry-taxonomy dt { font-weight: 650; }
+.entry-taxonomy dd { margin: 0; }

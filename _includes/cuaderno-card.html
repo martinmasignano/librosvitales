@@ -1,0 +1,13 @@
+{% assign entry = include.post %}
+<a class="card" href="{{ entry.url | relative_url }}">
+  <span class="jacket {{ entry.cover | default: 'jacket-default' | escape }}" aria-hidden="true">
+    {% if entry.book_author %}<small>{{ entry.book_author | escape }}</small>{% endif %}
+    <strong>{{ entry.title | escape }}</strong><i></i>
+  </span>
+  {% if entry.genre %}<span class="meta">{{ entry.genre | escape }}</span>{% endif %}
+  <b>{{ entry.title | escape }}</b>
+  {% if entry.book_author %}<span class="author">{{ entry.book_author | escape }}</span>{% endif %}
+  {% if include.show_date %}
+    <time class="entry-date" datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%d/%m/%Y' }}</time>
+  {% endif %}
+</a>

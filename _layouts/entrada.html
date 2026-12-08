@@ -1,0 +1,20 @@
+---
+layout: cuaderno
+---
+<article class="cuaderno-entry">
+  <a class="quiet" href="{{ '/cuaderno/' | relative_url }}">Volver al Cuaderno</a>
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.book_author %}<p class="entry-author">{{ page.book_author | escape }}</p>{% endif %}
+  <p class="entry-date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>
+  <div class="entry-copy">{{ content }}</div>
+  <dl class="entry-taxonomy">
+    <div>
+      <dt>Categorías</dt>
+      <dd>{{ page.categories | join: ', ' | escape }}</dd>
+    </div>
+    <div>
+      <dt>Etiquetas</dt>
+      <dd>{{ page.tags | join: ', ' | escape }}</dd>
+    </div>
+  </dl>
+</article>

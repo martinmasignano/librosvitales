@@ -1,0 +1,12 @@
+---
+layout: cuaderno
+title: Cuaderno
+permalink: /cuaderno/
+description: Reseñas y notas de lectura de Libros Vitales.
+---
+<h1>Cuaderno</h1>
+<div class="grid">
+  {% for post in site.posts %}
+    {% include cuaderno-card.html post=post show_date=true %}
+  {% endfor %}
+</div>

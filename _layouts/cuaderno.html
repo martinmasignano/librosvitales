@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1729EB">
+  <title>{{ page.title | escape }} · Libros Vitales</title>
+  <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.github.build_revision }}">
+</head>
+<body>
+{% include header.html %}
+<main class="cuaderno-page">
+  {{ content }}
+</main>
+{% include footer.html %}
+</body>
+</html>
