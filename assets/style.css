@@ -47,7 +47,7 @@ h2,.card b{font:750 clamp(2.1rem,3.7vw,3.8rem)/1.05 "Helvetica Neue",Arial,sans-
 #servicios h2 { color: inherit; }
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1.5rem, 3vw, 3.5rem);
 }
 .service-block {
@@ -57,7 +57,15 @@ h2,.card b{font:750 clamp(2.1rem,3.7vw,3.8rem)/1.05 "Helvetica Neue",Arial,sans-
 .service-block svg { display: block; width: 36px; height: 36px; }
 .service-block h3 { margin: 1rem 0 .6rem; font-size: clamp(1.4rem, 2.2vw, 2rem); line-height: 1.1; letter-spacing: -.04em; }
 .service-block p { max-width: 44ch; }
-.service-block p + p { margin-top: .75rem; }
+.work-map {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: clamp(1rem, 2.5vw, 2rem);
+  margin-top: clamp(1.5rem, 3vw, 3.5rem);
+}
+.work-map h3 { margin-top: 0; }
+.work-map p { max-width: none; }
+.work-map p + p { margin-top: .75rem; }
 @media (max-width: 47.99rem) {
   .service-grid { grid-template-columns: 1fr; }
 }
