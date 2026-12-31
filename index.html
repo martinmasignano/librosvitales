@@ -4,31 +4,35 @@ layout: null
 <!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1729EB"><title>Libros Vitales · Martín Masignano</title><meta name="description" content="Libros Vitales es un estudio editorial para quienes escriben y un cuaderno para quienes leen. Lectura editorial, clínica de obra y coaching literario."><link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.github.build_revision }}"></head><body>
 {% include header.html %}
 <main><section class="hero"><div class="intro"><h1>Buscando sentido a través de la <em>lectura</em></h1><p class="sub">Un estudio editorial para quienes escriben y un cuaderno para quienes leen.</p><div class="actions"><a class="button" href="mailto:hola@martinmasignano.com?subject=Estoy%20escribiendo%20%7C%20Libros%20Vitales">Estoy escribiendo</a></div></div>
-<img class="art yoga-art" src="{{ '/assets/yoga-mirada.webp' | relative_url }}" width="1085" height="723" fetchpriority="high" alt="Un ojo asoma entre las páginas de un libro abierto con una cinta roja como señalador."></section>
+<img class="art yoga-art" src="{{ '/assets/hero-vital.webp' | relative_url }}" width="1536" height="1024" fetchpriority="high" alt="Un ojo asoma entre las páginas de un libro abierto con una cinta uva como señalador."></section>
 <section id="servicios"><div class="sectionhead"><h2>Servicios editoriales</h2></div><p class="lead">¿En qué momento está tu escritura?</p>
 <div class="service-grid">
 <article class="service-block">
-  <svg width="36" height="36" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11q7-3 14 2 7-5 14-2v17q-7-3-14 2-7-5-14-2zM18 13v17M8 16q3-1 6 1M8 20q3-1 6 1"/><circle cx="29" cy="22" r="6"/><path d="m33.5 26.5 5 5"/></svg>
+  <div class="service-visual" aria-hidden="true"><span class="atlas-art atlas-book"></span><span class="graphic-sign sign-reading">,</span><span class="graphic-rule reading-rule"></span></div>
   <h3>Lectura editorial</h3>
   <p>Si tenés un manuscrito completo, lo leo de punta a punta. En el informe de lectura vas a encontrar qué funciona, dónde surgen dificultades y qué conviene revisar primero. El <a href="#mapa-de-obra">Mapa de Obra</a> ayuda a ver cómo se relacionan esos hallazgos.</p>
 </article>
 <article class="service-block">
-  <svg width="36" height="36" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M29 13v-2l-6-6H7v27h22v-4M23 5v7h6M11 15h10M11 20h6M11 25h4M19 26l1-6 12-12 5 5-12 12zM29 11l5 5"/></svg>
+  <div class="service-visual" aria-hidden="true"><span class="atlas-art atlas-spine"></span><span class="graphic-sign sign-bracket-left">[</span><span class="graphic-sign sign-bracket-right">]</span><span class="graphic-rule editing-rule"></span></div>
   <h3>Clínica de obra</h3>
   <p>Si tu obra está en desarrollo o en reescritura, trabajamos en encuentros sobre páginas concretas. Podemos probar otro punto de vista, revisar el orden de los capítulos o explorar cómo resolver una escena. De cada encuentro te llevás una decisión o una prueba para volver al texto.</p>
 </article>
 <article class="service-block">
-  <svg width="36" height="36" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 5c7 0 12 4 12 10s-5 10-12 10h-3l-7 5 1-8c-3-2-5-4-5-7 0-6 6-10 14-10zM30 16c4 1 7 4 7 8 0 3-1 5-4 7l1 5-6-4h-2c-5 0-8-2-10-5M10 13h12M10 17h8"/></svg>
+  <div class="service-visual" aria-hidden="true"><span class="atlas-art atlas-nib"></span><span class="graphic-sign sign-writing">…</span><span class="graphic-rule writing-rule"></span><span class="graphic-dot"></span></div>
   <h3>Coaching literario</h3>
   <p>Si querés empezar, retomar o sostener un proyecto, trabajamos sobre tu proceso de escritura. Definimos objetivos alcanzables, exploramos qué te está trabando y acordamos próximos pasos que puedas sostener a tu ritmo.</p>
 </article>
 </div>
 <aside class="service-block work-map" aria-labelledby="mapa-de-obra">
-  <svg width="36" height="36" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l10-4 10 4 10-4v26l-10 4-10-4-10 4zM15 5v26M25 9v26M10 24l10-8 10 4"/><circle cx="10" cy="24" r="1.5" fill="currentColor"/><circle cx="30" cy="20" r="1.5" fill="currentColor"/></svg>
+  
   <div>
     <h3 id="mapa-de-obra">Mapa de Obra</h3>
     <p>Es una herramienta visual de la lectura editorial. Pone las escenas, los capítulos o las secciones en el orden en que se leen y muestra qué aporta cada parte, cómo cambia el ritmo y qué preguntas se abren para quien lee.</p>
     <p>El mapa se adapta a cada texto. En una novela puede seguir la tensión y los personajes. En un ensayo, el desarrollo de las ideas y los argumentos. Lo usamos junto con el informe para conversar sobre la obra y decidir por dónde empezar la revisión.</p>
+  </div>
+  <div class="work-map-diagram" aria-hidden="true">
+    <div class="map-track"><span>Escenas</span><span>Capítulos</span><span>Secciones</span></div>
+    <div class="map-questions"><span>¿Qué aporta?</span><span>¿Cómo cambia el ritmo?</span><span>¿Qué preguntas abre?</span></div>
   </div>
 </aside>
 </section>
@@ -44,10 +48,6 @@ layout: null
   </div>
 </section>
 <section id="newsletter" aria-labelledby="newsletter-title">
-  <svg class="newsletter-envelope" width="60" height="44" viewBox="0 0 60 44" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
-    <rect x="5" y="6" width="50" height="33" rx="2"/>
-    <path d="m6 8 24 19L54 8M6 38l17-16m31 16L37 22"/>
-  </svg>
   <div><h2 id="newsletter-title">Suscribite al newsletter</h2><p>Recibí Libros Vitales en tu correo.</p></div>
   <a class="button" href="https://librosvitales.substack.com/subscribe">Suscribirme en Substack</a>
 </section>

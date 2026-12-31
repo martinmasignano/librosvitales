@@ -3,6 +3,11 @@ layout: cuaderno
 ---
 <article class="cuaderno-entry">
   <a class="quiet" href="{{ '/cuaderno/' | relative_url }}">Volver al Cuaderno</a>
+  <div class="entry-layout{% if page.photo %} has-photo{% endif %}">
+    {% if page.photo %}
+      <figure class="entry-photo"><img src="{{ page.photo | relative_url }}" alt="{{ page.title | escape }}, de {{ page.book_author | escape }}" width="864" height="1536"></figure>
+    {% endif %}
+    <div class="entry-body">
   <h1>{{ page.title | escape }}</h1>
   {% if page.book_author %}<p class="entry-author">{{ page.book_author | escape }}</p>{% endif %}
   <p class="entry-date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>
@@ -17,4 +22,6 @@ layout: cuaderno
       <dd>{{ page.tags | join: ', ' | escape }}</dd>
     </div>
   </dl>
+    </div>
+  </div>
 </article>
