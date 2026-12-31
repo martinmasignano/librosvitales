@@ -3,8 +3,16 @@ layout: null
 ---
 <!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1729EB"><title>Libros Vitales · Martín Masignano</title><meta name="description" content="Libros Vitales es un estudio editorial para quienes escriben y un cuaderno para quienes leen. Lectura editorial, clínica de obra y coaching literario."><link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.github.build_revision }}"></head><body>
 {% include header.html %}
+<!-- Chroma key: dissolve the saturated blue backdrop into the brand blue without changing the original WebP. -->
+<svg class="hero-filter" width="0" height="0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs>
+  <filter id="lv-hero-key" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1 0 1 0 0" result="blueDifference"/>
+    <feComponentTransfer in="blueDifference" result="blueKey"><feFuncA type="linear" slope="12.75" intercept="-9.55"/></feComponentTransfer>
+    <feComposite in="SourceGraphic" in2="blueKey" operator="out"/>
+  </filter>
+</defs></svg>
 <main><section class="hero"><div class="intro"><h1>Buscando sentido a través de la <em>lectura</em></h1><p class="sub">Un estudio editorial para quienes escriben y un cuaderno para quienes leen.</p><div class="actions"><a class="button" href="mailto:hola@martinmasignano.com?subject=Estoy%20escribiendo%20%7C%20Libros%20Vitales">Estoy escribiendo</a></div></div>
-<img class="art yoga-art" src="{{ '/assets/hero-vital.webp' | relative_url }}" width="1536" height="1024" fetchpriority="high" alt="Un ojo asoma entre las páginas de un libro abierto con una cinta uva como señalador."></section>
+<img class="art yoga-art" style="filter:url(#lv-hero-key)" src="{{ '/assets/hero-vital.webp' | relative_url }}" width="1536" height="1024" fetchpriority="high" alt="Un ojo asoma entre las páginas de un libro abierto con una cinta uva como señalador."></section>
 <section id="servicios"><div class="sectionhead"><h2>Servicios editoriales</h2></div><p class="lead">¿En qué momento está tu escritura?</p>
 <div class="service-grid">
 <article class="service-block">
